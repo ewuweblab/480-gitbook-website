@@ -1,3 +1,3 @@
 # Table of contents
 
-* [Page 1](README.md)
+* [DESN 480 Professional Practice](README.md)
