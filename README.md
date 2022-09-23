@@ -6,4 +6,4 @@ coverY: -506.5446985446985
 
 # DESN 480 Professional Practice
 
-> I will give Myself, and my Career the — Time and Attention — it deserves.
+> Give your Self, Your Work, and Your Life, the — Time and Attention — it deserves.
