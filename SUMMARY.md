@@ -5,14 +5,17 @@
 ## Your Self
 
 * [Mindfulness](your-self/mindfulness.md)
+* [Time vs. Attention](your-self/time-vs.-attention.md)
 
 ## Your Work
 
 * [What is Professionalism?](your-work/what-is-professionalism.md)
+* [Setup Harvest](your-work/setup-harvest.md)
 
 ## Your Life
 
 * [Journals](your-life/journals.md)
+* [Objectivity vs. Subjectivity](your-life/objectivity-vs.-subjectivity.md)
 
 ## Course Info
 
