@@ -15,7 +15,7 @@
 ## Your Life
 
 * [Journals](your-life/journals.md)
-* [Objectivity vs. Subjectivity](your-life/objectivity-vs.-subjectivity.md)
+* [Atomic Habits](your-life/atomic-habits.md)
 
 ## Course Info
 
