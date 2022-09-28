@@ -1,5 +1,7 @@
 # Time vs. Attention
 
+{% embed url="https://www.youtube.com/watch?v=iDbdXTMnOmE" %}
+
 > Time is infinite. Attention is finite.
 
 Subjectively: Time is not equal to money. Again, time is not equal to any dollar-amount. There are times that are completely and truly — priceless.
@@ -32,6 +34,8 @@ Time can be managed like money. Strategy for Personal Life, same as Business Lif
 
 ### Track It
 
+{% embed url="https://www.youtube.com/watch?v=L7rB_Iwlh8M" %}
+
 Where is your time going? Many services exist to track time for business, and personal use.
 
 [Harvest | Easy Time Tracking Software With Invoicing](https://www.getharvest.com/)
@@ -39,10 +43,9 @@ Where is your time going? Many services exist to track time for business, and pe
 [Time Tracking Apps for Desktop and Mobile | Harvest](https://www.getharvest.com/apps)
 
 * [Harvest](https://www.getharvest.com/)
-* [Toggl](https://toggl.com)
 * [Rescue Time](https://www.rescuetime.com/)
 * [iOS Screen Time](https://www.imore.com/screen-time-iphone-and-ipad-ios-12-everything-you-need-know)
-* Android Digital Life
+* [Android Digital Wellbeing](https://www.android.com/digital-wellbeing/)
 
 ### Questions
 

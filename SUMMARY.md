@@ -17,6 +17,11 @@
 * [Journals](your-life/journals.md)
 * [Atomic Habits](your-life/atomic-habits.md)
 
+## Projects
+
+* [Your Company](projects/your-company.md)
+* [Professional Development](projects/professional-development.md)
+
 ## Course Info
 
 * [Syllabus](course-info/syllabus.md)
