@@ -6,6 +6,7 @@
 
 * [Mindfulness](your-self/mindfulness.md)
 * [Time vs. Attention](your-self/time-vs.-attention.md)
+* [Lobby Presentations](your-self/lobby-presentations.md)
 
 ## Your Work
 
