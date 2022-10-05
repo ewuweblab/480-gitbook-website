@@ -1,9 +1,5 @@
 # Lesson 1
 
-
-
-## Lesson 1
-
 ## Read
 
 <mark style="background-color:green;">💡 \*\*How to Choose a Habit that Sticks\*\*</mark>
@@ -73,7 +69,8 @@ Your habits reshape your identity in a gradual way. It's slow and nearly impossi
   * Who do you want to be?
   * What values do you want to stand for?
   * What principles are important to you?
-* [ ] Determine one habit that casts a small vote for becoming that type of person.
+* [ ] Determine one habit that casts a small vote for becoming that type of person.&#x20;
+* [ ] [Share you answer on our FigJam Board](https://www.figma.com/file/qoWzCv5gGOaFUBPDRrCTor/Professional-Practice-\(Fall-2022\)?node-id=0%3A1)
 *   [ ] Download, complete, and upload _Identity Based Habit_
 
     Identity-Based+Habits.pdf
