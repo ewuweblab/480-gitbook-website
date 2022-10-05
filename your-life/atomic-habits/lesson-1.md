@@ -70,7 +70,7 @@ Your habits reshape your identity in a gradual way. It's slow and nearly impossi
   * What values do you want to stand for?
   * What principles are important to you?
 * [ ] Determine one habit that casts a small vote for becoming that type of person.&#x20;
-* [ ] [Share you answer on our FigJam Board](https://www.figma.com/file/qoWzCv5gGOaFUBPDRrCTor/Professional-Practice-\(Fall-2022\)?node-id=0%3A1)
+* [ ] [Share you answer: "The Habit I'll be focusing on is..." on our FigJam Board](https://www.figma.com/file/qoWzCv5gGOaFUBPDRrCTor/Professional-Practice-\(Fall-2022\)?node-id=0%3A1)
 *   [ ] Download, complete, and upload _Identity Based Habit_
 
     Identity-Based+Habits.pdf
