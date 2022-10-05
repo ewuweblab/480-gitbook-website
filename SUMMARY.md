@@ -17,6 +17,7 @@
 * [Journals](your-life/journals.md)
 * [Atomic Habits](your-life/atomic-habits/README.md)
   * [Lesson 0](your-life/atomic-habits/lesson-0.md)
+  * [Lesson 1](your-life/atomic-habits/lesson-1.md)
 
 ## Projects
 

@@ -52,10 +52,6 @@ I hope you're as excited as I am to get started. I'll have Lesson 1 coming your 
 
 ## Do
 
-*   [ ] Download _30 Days to Better Habits Workbook_
-
-    30 Days to Better Habits Workbook.pdf
-* [ ] Simply review outline of 12 Lessons. **Do** **Not** complete pages.
-*   [ ] Review database (Google Sheet) of habit examples
-
-    🗄️ [Database of Examples](https://docs.google.com/spreadsheets/d/14oKKZ\_MEy171WhvUe8OPzcCC53oKPWqEFEiAnN91\_7A/edit#gid=0)
+* [ ] [Review database of example habits](https://docs.google.com/spreadsheets/d/14oKKZ\_MEy171WhvUe8OPzcCC53oKPWqEFEiAnN91\_7A/edit#gid=0) from James Clear
+  * [https://docs.google.com/spreadsheets/d/14oKKZ\_MEy171WhvUe8OPzcCC53oKPWqEFEiAnN91\_7A/edit#gid=0](https://docs.google.com/spreadsheets/d/14oKKZ\_MEy171WhvUe8OPzcCC53oKPWqEFEiAnN91\_7A/edit#gid=0)
+* [ ] [Share your habits on FigJam board](https://www.figma.com/file/qoWzCv5gGOaFUBPDRrCTor/Professional-Practice-\(Fall-2022\)?node-id=0%3A1)
