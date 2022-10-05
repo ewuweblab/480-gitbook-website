@@ -1,7 +1,6 @@
 ---
-cover: >-
-  https://images.unsplash.com/photo-1455849318743-b2233052fcff?crop=entropy&cs=tinysrgb&fm=jpg&ixid=MnwxOTcwMjR8MHwxfHNlYXJjaHwxfHxwYXNzaW9ufGVufDB8fHx8MTY2Mzc4NDIyNw&ixlib=rb-1.2.1&q=80
-coverY: -506.5446985446985
+cover: https://pbs.twimg.com/media/FeT4276VUAA6s87?format=jpg&name=large
+coverY: 80.14328960645811
 ---
 
 # DESN 480 Professional Practice
