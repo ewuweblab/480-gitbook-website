@@ -1,5 +1,7 @@
 # Passive Income
 
+<figure><img src="../.gitbook/assets/7B2752A1-A9BB-42A7-B0B2-55929BF996E5.jpeg" alt=""><figcaption></figcaption></figure>
+
 ## What Could You Sell?
 
 Passive Income, Alternative Revenue Stream, Side Hustle, etc. are simply alterantive ways of making money. Be specific, and list all the things you could sell?
