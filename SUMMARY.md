@@ -12,6 +12,7 @@
 
 * [What is Professionalism?](your-work/what-is-professionalism.md)
 * [Setup Harvest](your-work/setup-harvest.md)
+* [Passive Income](your-work/passive-income.md)
 
 ## Your Life
 
