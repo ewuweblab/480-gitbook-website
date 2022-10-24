@@ -27,7 +27,8 @@
 
 ## Projects
 
-* [Your Company](projects/your-company.md)
+* [Pitch Sheet or Slides](projects/pitch-sheet-or-slides/README.md)
+  * [Content for Pitch Sheet or Slides](projects/pitch-sheet-or-slides/content-for-pitch-sheet-or-slides.md)
 * [Professional Development](projects/professional-development.md)
 * [Passive Income](projects/passive-income.md)
 
