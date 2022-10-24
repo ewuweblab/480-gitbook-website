@@ -29,6 +29,7 @@
 
 * [Your Company](projects/your-company.md)
 * [Professional Development](projects/professional-development.md)
+* [Passive Income](projects/passive-income.md)
 
 ## Course Info
 
