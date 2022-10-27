@@ -1,5 +1,5 @@
 ---
-cover: .gitbook/assets/Screen Shot 2022-10-26 at 5.52.20 PM.png
+cover: .gitbook/assets/Level.png
 coverY: 0
 ---
 
