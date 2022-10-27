@@ -1,6 +1,6 @@
 ---
-cover: https://pbs.twimg.com/media/FeT4276VUAA6s87?format=jpg&name=large
-coverY: 80.14328960645811
+cover: .gitbook/assets/Screen Shot 2022-10-26 at 5.52.20 PM.png
+coverY: 0
 ---
 
 # DESN 480 Professional Practice

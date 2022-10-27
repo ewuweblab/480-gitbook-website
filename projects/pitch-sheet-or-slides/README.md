@@ -24,7 +24,9 @@
 
 ### Requirements
 
-[Requirements & Content](https://www.notion.so/Requirements-Content-b0ade194d2864e1a8d9db9ad94b10aae)
+{% content-ref url="content-for-pitch-sheet-or-slides.md" %}
+[content-for-pitch-sheet-or-slides.md](content-for-pitch-sheet-or-slides.md)
+{% endcontent-ref %}
 
 ### Past Student Examples
 
