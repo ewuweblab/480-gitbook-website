@@ -1,6 +1,6 @@
 ---
 cover: .gitbook/assets/Level.png
-coverY: 0
+coverY: -18.440489432703004
 ---
 
 # DESN 480 Professional Practice
