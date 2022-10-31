@@ -34,6 +34,8 @@ Note: These are only one-sheet examples.
 
 [Student Examples](https://www.notion.so/Student-Examples-eb9c97fc4bdb413e8f4c12fa84cb617d)
 
+[Fall 2020 One Sheets](https://www.notion.so/Fall-2020-One-Sheets-419d8dd7094e4472ba4bb05903af97b2)
+
 ### Define
 
 Selling A Service with Examples.pdf

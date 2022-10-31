@@ -28,6 +28,7 @@
 ## Projects
 
 * [Pitch Sheet or Slides](projects/pitch-sheet-or-slides/README.md)
+  * [MilaNote Board](projects/pitch-sheet-or-slides/milanote-board.md)
   * [Content for Pitch Sheet or Slides](projects/pitch-sheet-or-slides/content-for-pitch-sheet-or-slides.md)
 * [Professional Development](projects/professional-development.md)
 * [Passive Income](projects/passive-income.md)
