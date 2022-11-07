@@ -16,6 +16,7 @@
 * [Setup Harvest](your-work/setup-harvest.md)
 * [Passive Income](your-work/passive-income.md)
 * [Incorporation](your-work/incorporation.md)
+* [Business Pitches](your-work/business-pitches.md)
 
 ## Your Life
 
