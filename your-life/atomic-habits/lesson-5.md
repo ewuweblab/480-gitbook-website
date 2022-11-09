@@ -74,6 +74,6 @@ By this stage, you should have designed an environment that allows you to comple
 ### Do
 
 * \[ ] Optimize the environment on your phone, or cloud service, or any other digital environment
-* \[ ] Determine one less thing you can do to reduce friction in you life
+* \[ ] Determine one thing you can do to reduce friction in you life
 * \[ ] Determine how your business services and products reduce friction for your Clients.
 * \[ ] Determine how hiring YOU, can eliminate friction for your employer
