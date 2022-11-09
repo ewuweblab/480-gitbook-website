@@ -2,7 +2,7 @@
 
 ### This is Water
 
-{% embed url="https://vimeo.com/107746121" %}
+{% embed url="https://www.youtube.com/watch?v=GbAH5DAs1oU&t=306s" %}
 
 From the New Yorker:
 
@@ -18,5 +18,6 @@ From the New Yorker:
 ### References
 
 * [Full Commencement Speech (YouTube)](https://www.youtube.com/watch?v=8CrOL-ydFMI)
+* [Full Commencement Speech with Subtitles](https://www.youtube.com/watch?v=ms2BvRbjOYo) (YouTube)
 * [This Is Water (New Yorker)](https://www.newyorker.com/books/page-turner/this-is-water)
 * [This is Water (WikiPedia)](https://en.wikipedia.org/wiki/This\_Is\_Water)
