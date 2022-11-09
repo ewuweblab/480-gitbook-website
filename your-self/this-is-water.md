@@ -15,6 +15,11 @@ From the New Yorker:
 * Subjectively, what are your thoughts?
 * Objectively, what are your thoughts?
 
+### David Foster Walllace
+
+* __[_End of Tour trailer_](https://www.youtube.com/watch?v=9Jl6qBNfQC4)__
+* [https://www.imdb.com/title/tt3416744/](https://www.imdb.com/title/tt3416744/)
+
 ### References
 
 * [Full Commencement Speech (YouTube)](https://www.youtube.com/watch?v=8CrOL-ydFMI)
