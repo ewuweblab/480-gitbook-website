@@ -9,6 +9,7 @@
 * [Lobby Presentations](your-self/lobby-presentations.md)
 * [Walking Meditation](your-self/walking-meditation.md)
 * [Pantopicon](your-self/pantopicon.md)
+* [This is Water](your-self/this-is-water.md)
 
 ## Your Work
 
