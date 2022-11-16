@@ -11,17 +11,6 @@
   * Define products and/or services costs, features, etc.
   * Target specific audience with _call to actions_
 
-### Goals
-
-* \[ ] Determine a Company Name
-* \[ ] Create your logo and tagline
-* \[ ] What are your Services?
-* \[ ] What is your Product?
-* \[ ] What work have you done?
-* \[ ] Why should I hire you?
-* \[ ] OK. How much? What is your hourly rate?
-* \[ ] Now, go find another project — while working on this on
-
 ### Requirements
 
 {% content-ref url="content-for-pitch-sheet-or-slides.md" %}
@@ -33,8 +22,6 @@
 Note: These are only one-sheet examples.
 
 [Student Examples](https://www.notion.so/Student-Examples-eb9c97fc4bdb413e8f4c12fa84cb617d)
-
-[Fall 2020 One Sheets](https://www.notion.so/Fall-2020-One-Sheets-419d8dd7094e4472ba4bb05903af97b2)
 
 ### Define
 
