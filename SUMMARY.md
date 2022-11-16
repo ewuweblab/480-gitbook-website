@@ -15,7 +15,6 @@
 
 * [What is Professionalism?](your-work/what-is-professionalism.md)
 * [Setup Harvest](your-work/setup-harvest.md)
-* [Passive Income](your-work/passive-income.md)
 * [Incorporation](your-work/incorporation.md)
 * [Business Pitches](your-work/business-pitches.md)
 
@@ -38,7 +37,7 @@
   * [Content for Pitch Sheet or Slides](projects/pitch-sheet-or-slides/content-for-pitch-sheet-or-slides.md)
 * [Professional Development](projects/professional-development.md)
 * [Freelance Project](projects/freelance-project.md)
-* [Passive Income](projects/passive-income.md)
+* [Passive Income (Extra Credit)](projects/passive-income-extra-credit.md)
 
 ## Course Info
 

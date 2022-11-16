@@ -1,10 +1,10 @@
-# Passive Income
+# Passive Income (Extra Credit)
 
 <figure><img src="../.gitbook/assets/7B2752A1-A9BB-42A7-B0B2-55929BF996E5.jpeg" alt=""><figcaption></figcaption></figure>
 
 ## What Could You Sell?
 
-Passive Income, Alternative Revenue Stream, Side Hustle, etc. are simply alterantive ways of making money. Be specific, and list all the things you could sell?
+Passive Income, Alternative Revenue Stream, Side Hustle, etc. are simply alternative ways of making money. Be specific, and list all the things you could sell?
 
 * Ideas
 * Design Services
@@ -73,3 +73,11 @@ Many _Creators_ do not charge for their ideas, products, or services. They simpl
 * [ ] Explore the different types of creators
 * [ ] Understand pricing model
 * [ ] What are the Pros and Cons?
+
+### DO
+
+Create a document in MS Word, Google Docs, etc. and address the following:
+
+* [ ] Determine a product that sells while you sleep
+* [ ] Create a sample, mockup, demo, etc. of product you'd like to sell
+* [ ] Determin where and how it will be sold
