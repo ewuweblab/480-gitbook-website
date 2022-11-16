@@ -45,7 +45,7 @@ Ideally, the actions that matter most should also be the actions that are easies
 ### Do
 
 * [ ] Determine one thing you can do in your PHYSICAL environments to help reach your desired habits
-  * [See examples categorized _Priming the Environment_](https://docs.google.com/spreadsheets/d/14oKKZ\_MEy171WhvUe8OPzcCC53oKPWqEFEiAnN91\_7A/edit?usp=sharing)__
+  * [See examples categorized in: _Strategy_ column, listed as _Priming the Environment_](https://docs.google.com/spreadsheets/d/14oKKZ\_MEy171WhvUe8OPzcCC53oKPWqEFEiAnN91\_7A/edit?usp=sharing)__
 * [ ] Determine one thing you can do in your DIGITAL environments to help reach your desired habits
   * Examples from Lecture: delete emails, create a calendar, setup reminders, etc.
 
