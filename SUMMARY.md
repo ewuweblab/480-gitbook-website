@@ -29,6 +29,7 @@
   * [Lesson 3](your-life/atomic-habits/lesson-3.md)
   * [Lesson 4](your-life/atomic-habits/lesson-4.md)
   * [Lesson 5](your-life/atomic-habits/lesson-5.md)
+  * [Lesson 6](your-life/atomic-habits/lesson-6.md)
 
 ## Projects
 
