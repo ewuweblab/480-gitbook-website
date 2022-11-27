@@ -15,5 +15,5 @@ A Figma, _FigJam,_ will be used for collaboration, polling, and just for fun. En
 
 ### Finals Dates
 
-* <mark style="background-color:orange;">Your Company: Freelance Project Presentation on</mark> <mark style="background-color:orange;"></mark><mark style="background-color:orange;">**Dec. 6 at 1pm in class**</mark>
-* <mark style="background-color:orange;">Your Professional Development project due to</mark> <mark style="background-color:orange;"></mark>_<mark style="background-color:orange;">Canvas</mark>_ <mark style="background-color:orange;"></mark><mark style="background-color:orange;">on on</mark> <mark style="background-color:orange;"></mark><mark style="background-color:orange;">**Dec. 6 at 1pm on Canvas**</mark>
+* <mark style="background-color:orange;">Your Company: Freelance Project Presentation on</mark> <mark style="background-color:orange;"></mark><mark style="background-color:orange;">**Dec. 7 at 1pm in class**</mark>
+* <mark style="background-color:orange;">Your Professional Development project due to</mark> <mark style="background-color:orange;"></mark>_<mark style="background-color:orange;">Canvas</mark>_ <mark style="background-color:orange;"></mark><mark style="background-color:orange;">on on</mark> <mark style="background-color:orange;"></mark><mark style="background-color:orange;">**Dec. 7 at 1pm on Canvas**</mark>
