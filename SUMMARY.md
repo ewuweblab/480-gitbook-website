@@ -37,7 +37,7 @@
   * [Content for Pitch Sheet or Slides](projects/pitch-sheet-or-slides/content-for-pitch-sheet-or-slides.md)
 * [Professional Development](projects/professional-development.md)
 * [Freelance Project](projects/freelance-project.md)
-* [Passive Income (Extra Credit)](projects/passive-income-extra-credit.md)
+* [Passive Income](projects/passive-income.md)
 
 ## Course Info
 

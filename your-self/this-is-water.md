@@ -17,7 +17,7 @@ From the New Yorker:
 
 ### David Foster Walllace
 
-* __[_End of Tour trailer_](https://www.youtube.com/watch?v=9Jl6qBNfQC4)__
+* [_End of Tour trailer_](https://www.youtube.com/watch?v=9Jl6qBNfQC4)
 * [https://www.imdb.com/title/tt3416744/](https://www.imdb.com/title/tt3416744/)
 
 ### References

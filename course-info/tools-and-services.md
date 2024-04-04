@@ -36,7 +36,7 @@ _LinkedIn Learning_ courses will be used for various modules and/or specific top
    * Do you live in the CITY of Spokane i.e. zipcode 99201-99260, 99202, 99203, etc.?
    * Do you live in the COUNTY of Spokane, e.g. Cheney, Spokane Valley, etc?&#x20;
 2. Sign up for FREE Library Card
-   * Spokane CITY. Go to _Spokane Public Library at_ [_https://www.spokanelibrary.org/_](https://www.spokanelibrary.org/)__
+   * Spokane CITY. Go to _Spokane Public Library at_ [_https://www.spokanelibrary.org/_](https://www.spokanelibrary.org/)
    * Spokane COUNTY. Go to Spokane County Library District at [https://www.scld.org/](https://www.scld.org/)
 3. Log into LinkedIn Learning
    * CITY via [https://www.linkedin.com/learning-login/go/spokanepubliclibrary](https://www.linkedin.com/learning-login/go/spokanepubliclibrary)
