@@ -11,12 +11,6 @@
   * Define products and/or services costs, features, etc.
   * Target specific audience with _call to actions_
 
-### Requirements
-
-{% content-ref url="../pitch-deck-of-slides/content-for-pitch-deck.md" %}
-[content-for-pitch-deck.md](../pitch-deck-of-slides/content-for-pitch-deck.md)
-{% endcontent-ref %}
-
 ### Past Student Examples
 
 * [Allison Haynie](https://docs.google.com/presentation/d/1Sg3nsqdxi9T78RvEwoQPdU1vQBjwAd6-P82XZyLU3ak/edit#slide=id.p)
