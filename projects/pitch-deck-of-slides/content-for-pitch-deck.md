@@ -11,9 +11,7 @@
 
 ### Requirements
 
-* Pick your format
-  * Option A: **11x17 PDF sheet in portrait or landscape**
-  * Option B: **slide deck in PowerPoint, Keynote, Slides, etc.**
+* Pick your software/service in PowerPoint, Google Slides, Keynote, Slides.com, etc.
 
 ### Content
 
