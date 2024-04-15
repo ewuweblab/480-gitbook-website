@@ -1,7 +1,5 @@
 # Pitch Deck of Slides
 
-## Pitch Slides
-
 ### Overview
 
 * A _pitch deck_ showcases a specific Company, it's employees, products, services, and body of work
