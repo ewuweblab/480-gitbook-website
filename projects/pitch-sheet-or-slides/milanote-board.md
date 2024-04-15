@@ -16,16 +16,20 @@
 
 ### Brand Identity
 
-* \[ ] Determine a Company Name
+* Determine a Company Name
   * [Is it available? ](https://ccfs.sos.wa.gov/#/BusinessSearch)Look it up.&#x20;
-* \[ ] What is your tagline
-* \[ ] Optionally, create your logo&#x20;
+* What is your tagline
+* Optionally, create your logo&#x20;
 
 ### Perception
 
 * How do you want to be perceived?
 * What is the messaging and voice?&#x20;
 * Better yet, how don't you want to be perceived?&#x20;
+
+### Why?
+
+* Why should the Client hire you?
 
 ### Services
 
@@ -39,11 +43,7 @@
 
 * What work have you done?
 
-### Why?
-
-* \[ ] Why should the Client hire you?
-
 ### Rates & Pricing
 
-* \[ ] OK. How much? What is your hourly rate?
+* How much? What is your hourly rate?
 
