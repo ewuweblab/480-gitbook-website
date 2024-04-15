@@ -27,8 +27,7 @@
 * Clearly define the type of work you'd like
 * Understand the services, and customers of your Employer
 
-### Reference
+### References
 
-* [Design a High-Impact Sell Sheet](https://www.linkedin.com/learning/design-a-high-impact-sell-sheet/) from LinkedIn Learning
-* Complete _Selling a Service_ questionnaire
+* [See videos from LinkedIn Learning](https://www.linkedin.com/learning/search?keywords=pitchdeck)
 
