@@ -1,4 +1,4 @@
-# Content for Pitch Sheet or Slides
+# Content for Pitch Deck
 
 ### Summary
 

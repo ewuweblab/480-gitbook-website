@@ -32,9 +32,9 @@
 
 ## Projects
 
-* [Pitch Deck of Slides](projects/pitch-deck-of-slides/README.md)
-  * [Why Pitch?](projects/pitch-deck-of-slides/why-pitch.md)
-  * [Content for Pitch Sheet or Slides](projects/pitch-deck-of-slides/content-for-pitch-sheet-or-slides.md)
+* [Pitch Deck of Slides](projects/pitch-sheet-or-slides/README.md)
+  * [Why Pitch?](projects/pitch-sheet-or-slides/milanote-board.md)
+  * [Content for Pitch Deck](projects/pitch-deck-of-slides/content-for-pitch-deck.md)
 * [Professional Development](projects/professional-development.md)
 * [Freelance Project](projects/freelance-project.md)
 * [Passive Income](projects/passive-income.md)

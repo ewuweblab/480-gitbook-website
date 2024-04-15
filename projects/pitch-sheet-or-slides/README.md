@@ -13,8 +13,8 @@
 
 ### Requirements
 
-{% content-ref url="content-for-pitch-sheet-or-slides.md" %}
-[content-for-pitch-sheet-or-slides.md](content-for-pitch-sheet-or-slides.md)
+{% content-ref url="../pitch-deck-of-slides/content-for-pitch-deck.md" %}
+[content-for-pitch-deck.md](../pitch-deck-of-slides/content-for-pitch-deck.md)
 {% endcontent-ref %}
 
 ### Past Student Examples

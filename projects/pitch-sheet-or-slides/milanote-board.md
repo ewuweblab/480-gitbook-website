@@ -1,4 +1,4 @@
-# MilaNote Board
+# Why Pitch?
 
 > Your company’s appeal isn’t defined by services and pricing alone. The modern creative landscape is an oversaturated market. Your potential clients are in a constant state of social, informational, and visual overload. Create something “extra” to convince them to choose you over the next person. People are looking for more. They are looking for personality, for something they can relate to, believe in. They want to see a designer or design firm with purpose, passion, conviction, and an aesthetic that inspires them or matches their own.
 
